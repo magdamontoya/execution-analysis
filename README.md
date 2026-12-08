@@ -10,7 +10,7 @@ What it found
 
 Run against a real 396-trade account over 58 million ticks, spread alone consumed 20.6% of everything the account had won. Just over half of that was avoidable by switching from market to limit orders. The worst execution hour showed spread at 4.9x its normal level, and one instrument cost 3.7x in spread what it returned.
 
-The headline is the method, not the number: execution cost was roughly half of the account's total loss, and none of it was visible in the broker's report.
+I built this to understand my own losses. The assumption was that the analysis was wrong. The data said the analysis was roughly a coin flip either way, and that the money was going somewhere else entirely.
 
 How it works
 
